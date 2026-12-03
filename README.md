@@ -1,9 +1,9 @@
-Hi there, I'm Annamaria 👋 Specialised in Full Stack Development and Data Engineering.  
+Hi there, I'm Annamaria 👋 Specialised in Tech Marketing, Full Stack Development and Data Engineering.  
 
 - ❤️ My passion is tech for good. 
 - 👩🏻‍💻 MERN Tech Stack [`Javascript`, `React`, `Node.JS`, `Express.JS`] and Data Engineering [`SQL`, `Python`]
 - 🖼️ Frameworks I love: `Next.js` and `Flask`
-- 📝 Currently learning: `Machine Learning`
+- 📝 Currently learning: `MarTech`
 - 🎨 I care about the `user experience` from `design` to `accessibility` and the power of `data`. 
 - 🐧 I love to share fun facts.
 
