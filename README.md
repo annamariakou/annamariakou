@@ -19,11 +19,6 @@ Hi there, I'm Annamaria 👋 Specialised in Tech Marketing, Full Stack Developme
 | Task Penguin                    | Task Penguin combines the fun of a Tamagotchi with the functionality of a to-do list. Users can add, delete, and edit tasks while earning hearts for their penguin pet each time they complete a task.                                                                                                                                                                                                                                                                                                                                             | `Python`, `Flask`, `Javascript`, `HTML`, `CSS`                                                                                                                                                                   | [Repo](https://github.com/annamariakou/Task-Penguin)                                                                                                   |
 
 
-## 👩‍🍳 Projects Under Construction
-
-- **Plant Swap**: An app the local community can use to swap plants.
-- **Katsika**: An app for job seekers. 
-- **Carbon Emissions app**
 
 
 <!--
