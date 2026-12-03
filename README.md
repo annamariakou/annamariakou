@@ -7,7 +7,7 @@ Hi there, I'm Annamaria 👋 Specialised in Tech Marketing, Full Stack Developme
 - 🎨 I care about the `user experience` from `design` to `accessibility` and the power of `data`. 
 - 🐧 I love to share fun facts.
 
-📲 Let's connect on [linkedin](https://www.linkedin.com/in/annamariakou/) if you'd like to get in touch or to hear a fun fact. 
+📲 Let's connect on [linkedin](https://www.linkedin.com/in/annamariakou/) . 
 
 ## 🚀 Projects 
       
